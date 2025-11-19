@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IVC Fluid Responsiveness</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+    <link rel="stylesheet" href="https://code.getmdl.io/1.3.0/material.indigo-pink.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="manifest" href="manifest.json">
+</head>
+<body>
+    <div class="mdl-layout mdl-js-layout mdl-layout--fixed-header">
+        <header class="mdl-layout__header">
+            <div class="mdl-layout__header-row">
+                <span class="mdl-layout-title">IVC Fluid Responsiveness</span>
+            </div>
+        </header>
+        <main class="mdl-layout__content">
+            <div class="page-content">
+                <div class="mdl-card mdl-shadow--2dp">
+                    <div class="mdl-card__title">
+                        <h2 class="mdl-card__title-text">Ventilation Mode</h2>
+                    </div>
+                    <div class="mdl-card__supporting-text">
+                        <label class="mdl-radio mdl-js-radio mdl-js-ripple-effect" for="spontaneous">
+                            <input type="radio" id="spontaneous" class="mdl-radio__button" name="ventilation" value="spontaneous" checked>
+                            <span class="mdl-radio__label">Spontaneous Breathing</span>
+                        </label>
+                        <br>
+                        <label class="mdl-radio mdl-js-radio mdl-js-ripple-effect" for="positive-pressure">
+                            <input type="radio" id="positive-pressure" class="mdl-radio__button" name="ventilation" value="positive-pressure">
+                            <span class="mdl-radio__label">Positive Pressure Ventilation</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div id="spontaneous-inputs" class="mdl-card mdl-shadow--2dp">
+                    <div class="mdl-card__title">
+                        <h2 class="mdl-card__title-text">Spontaneous Breathing Inputs</h2>
+                    </div>
+                    <div class="mdl-card__supporting-text">
+                        <div class="mdl-textfield mdl-js-textfield mdl-textfield--floating-label">
+                            <input class="mdl-textfield__input" type="number" id="max-exp-diameter">
+                            <label class="mdl-textfield__label" for="max-exp-diameter">Max Expiratory Diameter (mm)</label>
+                        </div>
+                        <div class="mdl-textfield mdl-js-textfield mdl-textfield--floating-label">
+                            <input class="mdl-textfield__input" type="number" id="min-insp-diameter">
+                            <label class="mdl-textfield__label" for="min-insp-diameter">Min Inspiratory Diameter (mm)</label>
+                        </div>
+                        <div class="mdl-textfield mdl-js-textfield mdl-textfield--floating-label">
+                            <input class="mdl-textfield__input" type="number" id="ivc-diameter">
+                            <label class="mdl-textfield__label" for="ivc-diameter">IVC Diameter (mm)</label>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="positive-pressure-inputs" class="mdl-card mdl-shadow--2dp" style="display: none;">
+                    <div class="mdl-card__title">
+                        <h2 class="mdl-card__title-text">Positive Pressure Ventilation Inputs</h2>
+                    </div>
+                    <div class="mdl-card__supporting-text">
+                        <div class="mdl-textfield mdl-js-textfield mdl-textfield--floating-label">
+                            <input class="mdl-textfield__input" type="number" id="max-ivc-diameter">
+                            <label class="mdl-textfield__label" for="max-ivc-diameter">Max IVC Diameter (mm)</label>
+                        </div>
+                        <div class="mdl-textfield mdl-js-textfield mdl-textfield--floating-label">
+                            <input class="mdl-textfield__input" type="number" id="min-ivc-diameter">
+                            <label class="mdl-textfield__label" for="min-ivc-diameter">Min IVC Diameter (mm)</label>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mdl-card mdl-shadow--2dp">
+                    <div class="mdl-card__actions mdl-card--border">
+                        <button class="mdl-button mdl-js-button mdl-button--raised mdl-js-ripple-effect mdl-button--accent" id="calculate-btn">
+                            Calculate
+                        </button>
+                    </div>
+                </div>
+
+                <div id="result" class="mdl-card mdl-shadow--2dp" style="display: none;">
+                    <div class="mdl-card__title">
+                        <h2 class="mdl-card__title-text">Result</h2>
+                    </div>
+                    <div class="mdl-card__supporting-text" id="result-text">
+                    </div>
+                </div>
+
+                <div class="mdl-card mdl-shadow--2dp">
+                    <div class="mdl-card__title">
+                        <h2 class="mdl-card__title-text">My Notes</h2>
+                    </div>
+                    <div class="mdl-card__supporting-text">
+                        My notes
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script defer src="https://code.getmdl.io/1.3.0/material.min.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>

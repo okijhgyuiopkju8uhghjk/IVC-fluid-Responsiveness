@@ -1,0 +1,7 @@
+first we ask if the patient in positive pressure ventilation or breathing spontaneously , if the patient is breathing spontaneously we will ask the user to input maximum expiratory diameter, minimum inspiratory diameter and IVC diameter, then the  app  will then calculate IVC collapsibility index (CI)  using the formula CI = (maximum expiratory diameter - minimum inspiratory diameter) / maximum expiratory diameter . if the ci is < 0.5 and IVC diameter is < 20 mm , then the app will use a grading rubric to show that the patient may be fluid responsive
+
+if the patient is in positive pressure ventilation we will ask  maximum IVC diameter, minimum IVC diameter and calculate IVC distensibility index (DI) using the formula  DI = (maximum IVC diameter - minimum IVC diameter) / IVC maximum , if the DI is > or =  0.18 , if > 0.18 not likely to be fluid responsive. the app will use a grading rubric to show if the patient may is fluid responsive
+
+- the app should be a PWA with network first strategy
+- it should use googles material designed style for the UI
+
